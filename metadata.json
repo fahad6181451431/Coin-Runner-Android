@@ -1,0 +1,6 @@
+{
+  "name": "Coin Runner",
+  "description": "An optimized endless runner game for Android using Kotlin and Jetpack Compose, with an interactive 3D web simulation, code inspector, and shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
